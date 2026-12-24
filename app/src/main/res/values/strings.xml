@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">jiskii</string>
+    <string name="os_version_label">1.0.0-strap</string>
+    <string name="os_package_label">com.hunrutech.jiskii</string>
+    <string name="cd_launcher_icon">jiskii Launcher Icon</string>
+    <string name="cd_activities">Activities overview</string>
+    <string name="cd_shade_toggle">Open quick settings shade</string>
+    <string name="cd_close_window">Close window</string>
+    <string name="cd_minimize_window">Minimize window</string>
+    <string name="cd_maximize_window">Maximize or restore window</string>
+    <string name="cd_snap_left">Snap window left</string>
+    <string name="cd_snap_right">Snap window right</string>
+    <string name="cd_resize_window">Resize window</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_prev_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_desktop_wallpaper">Desktop wallpaper</string>
+    <string name="cd_app_drawer">Open app drawer</string>
+    <string name="cd_split_view">Toggle split screen</string>
+    <string name="cd_run_command">Execute command</string>
+    <string name="cd_copy_output">Copy output</string>
+    <string name="cd_clear_terminal">Clear terminal</string>
+</resources>
